@@ -1,0 +1,108 @@
+import { LabModuleMeta } from '@/types/lab';
+
+export const LAB_MODULES: LabModuleMeta[] = [
+  {
+    id: 'cnn-explorer',
+    title: 'CNN Architecture Explorer',
+    shortTitle: 'CNN Explorer',
+    category: 'Computer Vision',
+    description:
+      'Step through an 8-stage Convolutional Neural Network pipeline from raw pixel matrix to spatial feature maps, activation, pooling, and detection head.',
+    iconName: 'Layers',
+    relatedRoute: '/detection',
+    relatedRouteLabel: 'Explore in Object Detection',
+    concepts: ['Convolution Kernels', 'Feature Maps', 'ReLU Activation', 'MaxPooling', 'Receptive Field'],
+    badgeColor: '#00D9FF',
+  },
+  {
+    id: 'yolo-pipeline',
+    title: 'YOLO Object Detection Pipeline',
+    shortTitle: 'YOLO Pipeline',
+    category: 'Object Detection',
+    description:
+      'Explore the end-to-end 10-stage single-pass perception architecture of You Only Look Once (YOLO) detectors from input tensor to decoupled heads and NMS.',
+    iconName: 'Zap',
+    relatedRoute: '/detection',
+    relatedRouteLabel: 'View Live Perception',
+    concepts: ['Letterboxing', 'CSPDarknet Backbone', 'PANet Neck', 'Decoupled Heads', 'Anchor-Free BBox Regression'],
+    badgeColor: '#4770FE',
+  },
+  {
+    id: 'detection-fundamentals',
+    title: 'Object Detection Fundamentals',
+    shortTitle: 'Detection Basics',
+    category: 'Object Detection',
+    description:
+      'Interactive laboratory demonstrating Bounding Boxes, Confidence Thresholds, Intersection over Union (IoU) calculation, and Non-Maximum Suppression (NMS).',
+    iconName: 'Crosshair',
+    relatedRoute: '/detection',
+    relatedRouteLabel: 'Test Image Workspace',
+    concepts: ['Bounding Boxes', 'Confidence Gating', 'IoU Formula', 'NMS Filtering', 'Precision & Recall', 'mAP'],
+    badgeColor: '#22C55E',
+  },
+  {
+    id: 'lane-detection',
+    title: 'Lane Detection Laboratory',
+    shortTitle: 'Lane Detection',
+    category: 'Autonomous Perception',
+    description:
+      'Interactive lane boundary identification, Region of Interest (ROI) masking, Canny edge detection, and real-time lateral Lane Departure Warning (LDW).',
+    iconName: 'Spline',
+    relatedRoute: '/simulation',
+    relatedRouteLabel: 'Open Live Simulation',
+    concepts: ['Region of Interest (ROI)', 'Canny Edge Detection', 'Hough Transform', 'Polynomial Lane Fitting', 'Lane Departure Warning'],
+    badgeColor: '#F59E0B',
+  },
+  {
+    id: 'pedestrian-recognition',
+    title: 'Pedestrian Recognition & VRU Safety',
+    shortTitle: 'Pedestrian Safety',
+    category: 'Autonomous Perception',
+    description:
+      'Vulnerable Road User (VRU) detection in crosswalk zones, persistent tracking IDs, dynamic proximity metrics, and emergency braking warning horizons.',
+    iconName: 'UserCheck',
+    relatedRoute: '/traffic',
+    relatedRouteLabel: 'Open Traffic Intelligence',
+    concepts: ['VRU Detection', 'Crosswalk Hazard Zone', 'Time-to-Collision (TTC)', 'Proximity Horizons', 'AEB Preemption'],
+    badgeColor: '#EF4444',
+  },
+  {
+    id: 'traffic-signs',
+    title: 'Traffic Sign Recognition',
+    shortTitle: 'Traffic Signs',
+    category: 'Computer Vision',
+    description:
+      'Compare full-frame Object Detection against cropped Sign Classification, exploring deep CNN categorization on international regulatory, warning, and mandatory signs.',
+    iconName: 'Octagon',
+    relatedRoute: '/detection',
+    relatedRouteLabel: 'Inspect Perception Stream',
+    concepts: ['Localization vs Classification', 'Sign Crop Preprocessing', 'Softmax Probability', 'Regulatory Rules', 'GTSRB Benchmark'],
+    badgeColor: '#A855F7',
+  },
+  {
+    id: 'sensor-fusion',
+    title: 'Sensor Fusion Laboratory',
+    shortTitle: 'Sensor Fusion',
+    category: 'Autonomous Perception',
+    description:
+      'Understand how autonomous mobility platforms fuse Camera, LiDAR 3D point clouds, Radar Doppler velocity, Ultrasonic sensors, and GPS/IMU for 360° environmental certainty.',
+    iconName: 'Radio',
+    relatedRoute: '/autonomous',
+    relatedRouteLabel: 'Open Autonomous Vehicles',
+    concepts: ['Camera vs LiDAR vs Radar', 'Point Cloud Depth', 'Doppler Velocity', 'Kalman Filter Fusion', 'Occupancy Grid'],
+    badgeColor: '#06B6D4',
+  },
+  {
+    id: 'training-lifecycle',
+    title: 'Deep Learning Model Training Lifecycle',
+    shortTitle: 'Training Lifecycle',
+    category: 'ML Engineering',
+    description:
+      'Interactive 10-stage lifecycle timeline explaining dataset collection, annotation, data splitting, loss optimization, validation, and edge deployment for self-driving models.',
+    iconName: 'Cpu',
+    relatedRoute: '/project-info',
+    relatedRouteLabel: 'View Project System Architecture',
+    concepts: ['Dataset Splitting (70/15/15)', 'Loss Functions (CIoU/Focal)', 'Learning Rate Scheduling', 'Overfitting & Regularization', 'TensorRT Quantization'],
+    badgeColor: '#EC4899',
+  },
+];
